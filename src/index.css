@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Cormorant Garamond", serif;
+  --font-body: "Inter", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-primary: #4A2C2A; /* Deep Terracotta */
+  --color-primary-container: #8B4513;
+  --color-secondary: #138808; /* India Green */
+  --color-secondary-fixed: #FF9933; /* Saffron */
+  --color-background: #FFF9F0; /* Warm Cream */
+  --color-surface: #FFF9F0;
+  --color-surface-container: #F5E6D3;
+  --color-surface-container-low: #FAF0E6;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-surface-variant: #5D4037;
+  --color-outline: #A1887F;
+  --color-outline-variant: #D7CCC8;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-background text-primary;
+  }
+}
+
+.wisdom-card-accent {
+  border-left: 4px solid #FF9933;
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, #4A2C2A 0%, #8B4513 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.indian-pattern {
+  background-image: radial-gradient(#FF9933 0.5px, transparent 0.5px);
+  background-size: 20px 20px;
+  opacity: 0.1;
+}
